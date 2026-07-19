@@ -1,0 +1,4 @@
+{
+  "name": "i-have-adhd",
+  "description": "Shape Claude Code output for an ADHD reader: lead with the next action, number steps, suppress tangents, restate state, make wins visible. Adapted for Eric, with a precedence rule that yields to his reasoning-first and assumption-audit preferences when invoked."
+}
