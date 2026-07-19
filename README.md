@@ -9,7 +9,7 @@ assumption-audit rules when he invokes them.
 
 ## Install from this repo (works on any computer)
 
-    claude plugin marketplace add <your-github-username>/i-have-adhd
+    claude plugin marketplace add overkamperic/i-have-adhd
     claude plugin install i-have-adhd@i-have-adhd
 
 `marketplace add` accepts the `owner/repo` shorthand for a public GitHub repo.
